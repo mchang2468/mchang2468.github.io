@@ -1,17 +1,23 @@
-import React from "react"; 
+import { Page } from '../../components.jsx'
+import { LinkList } from '../projects/index.jsx'
+
+const PAPERS = [
+  {
+    name: 'Amazon Product Data Research Paper',
+    links: [{ label: 'Read the paper', href: 'https://tinyurl.com/c4jwj83c' }],
+  },
+  {
+    name: 'Men’s College Basketball Statistical Analysis',
+    links: [{ label: 'Read the paper', href: 'https://drive.google.com/file/d/16n3mzKcAcFK9KoUCvZGLEqwJBfo4yJGg/view?usp=sharing' }],
+  },
+]
 
 const Research = () => {
-    return (
-        <div>
-            <h1>Research</h1>
-            <div>
-                    <a href="https://tinyurl.com/c4jwj83c" target="_blank" rel="noopener noreferrer"> [Click Here] Amazon Product Data Research Paper</a>
-            </div>
-            <div>
-                    <a href="https://drive.google.com/file/d/16n3mzKcAcFK9KoUCvZGLEqwJBfo4yJGg/view?usp=sharing" target="_blank" rel="noopener noferrer"> [Click Here] Men's College Basketball Statistical Analysis</a>
-            </div>
-        </div>
-    );
+  return (
+    <Page title="Research">
+      <LinkList projects={PAPERS} />
+    </Page>
+  )
 }
 
-export default Research;
+export default Research

@@ -1,75 +1,52 @@
-import React from "react"; 
+import { Page } from '../../components.jsx'
+
+const GROUPS = [
+  {
+    title: 'Programming',
+    items: [
+      'R', 'Python', 'SQL', 'Java', 'C', 'UNIX', 'HTML', 'CSS', 'JavaScript', 'React', 'LaTeX',
+      'AI/ML', 'Data Visualization', 'Statistical Analysis', 'UI/UX and Product Design',
+    ],
+  },
+  {
+    title: 'Software',
+    items: [
+      'Tableau', 'Domo', 'Git', 'GitHub', 'VS Code', 'Replit', 'Jupyter Notebooks', 'RStudio',
+      'Eclipse IDE', 'Figma', 'Canva', 'Hostinger', 'Wix', 'Adobe InDesign', 'Adobe Photoshop',
+      'Notion', 'Synergy Sports Analytics', 'KenPom', 'Sports Reference', 'Google Suite',
+      'Microsoft Office Suite', 'Claude', 'ChatGPT', 'Microsoft Copilot', 'Google Gemini',
+    ],
+  },
+  {
+    title: 'Languages',
+    items: ['English (fluent)', 'Mandarin Chinese (proficient)', 'French (proficient)'],
+  },
+  {
+    title: 'Passions',
+    items: [
+      'Classical music (violin, piano)', 'Basketball', 'Tennis', 'Traveling', 'Calisthenics',
+      'Soccer', 'Frisbee', 'Esports', 'Graphic design',
+    ],
+  },
+]
 
 const SkillsAndPassions = () => {
-    return (
-        <div>
-            <h1>Skills and Passions</h1>
-            <h2>Programming</h2>
-            <ul>
-                <li>R</li>
-                <li>Python</li>
-                <li>SQL</li>
-                <li>Java</li>
-                <li>C</li>
-                <li>UNIX</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React</li>
-                <li>LaTeX</li>
-                <li>AI/ML</li>
-                <li>Data Visualization</li>
-                <li>Statistical Analysis</li>
-                <li>UI/UX and Product Design</li>
+  return (
+    <Page title="Skills & Passions">
+      <div className="skills">
+        {GROUPS.map((g) => (
+          <section key={g.title} className="skills__group" data-reveal>
+            <h2 className="section-title">{g.title}</h2>
+            <ul className="chips chips--lg">
+              {g.items.map((i, n) => (
+                <li key={i} className="chip" style={{ '--i': n }}>{i}</li>
+              ))}
             </ul>
-            <h2>Software</h2>
-            <ul>
-                <li>Tableau</li>
-                <li>Domo</li>
-                <li>Git</li>
-                <li>GitHub</li>
-                <li>VS Code</li>
-                <li>Replit</li>
-                <li>Jupyter Notebooks</li>
-                <li>RStudio</li>
-                <li>Eclipse IDE</li>
-                <li>Figma</li>
-                <li>Canva</li>
-                <li>Hostinger</li>
-                <li>Wix</li>
-                <li>Adobe InDesign</li>
-                <li>Adobe Photoshop</li>
-                <li>Notion</li>
-                <li>Synergy Sports Analytics</li>
-                <li>Kenpom</li>
-                <li>Sports Reference</li>
-                <li>Google Suite</li>
-                <li>Microsoft Office Suite</li>
-                <li>Claude</li>
-                <li>ChatGPT</li>
-                <li>Microsoft Copilot</li>
-                <li>Google Gemini</li>
-            </ul>
-            <h2>Languages</h2>
-            <ul>
-                <li>English (Fluent)</li>
-                <li>Mandarin Chinese (Proficient)</li>
-                <li>French (Proficient)</li>
-            </ul>
-            <h2>Passions</h2>
-            <ul>
-                <li>Classical Music (Violin, Piano)</li>
-                <li>Basketball</li>
-                <li>Tennis</li>
-                <li>Traveling</li>
-                <li>Calisthenics</li>
-                <li>Soccer</li>
-                <li>Frisbee</li>
-                <li>Esports</li>
-                <li>Graphic Design</li>
-            </ul>
-        </div>
-    );
+          </section>
+        ))}
+      </div>
+    </Page>
+  )
 }
 
-export default SkillsAndPassions;
+export default SkillsAndPassions

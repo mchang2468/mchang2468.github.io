@@ -1,12 +1,87 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="is-loading">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>michaelchangportfolio</title>
+    <meta name="theme-color" content="#0a2240" />
+    <meta
+      name="description"
+      content="Michael Chang — Statistics and Data Science at Yale. Basketball analytics, product design, and data work."
+    />
+    <title>Michael Chang</title>
+    <!-- Loading screen styles live here so the ball shows before the app's JavaScript loads. -->
+    <style>
+      html.is-loading, html.is-loading body { background: #0a2240; overflow: hidden; }
+      #loader {
+        position: fixed; inset: 0; z-index: 1000;
+        display: grid; place-items: center;
+        background: #0a2240;
+        transition: opacity 0.55s ease, visibility 0.55s ease;
+      }
+      #loader.is-done { opacity: 0; visibility: hidden; }
+      .loader__stage { position: relative; width: 120px; height: 190px; }
+      .loader__floor {
+        position: absolute; left: -40px; right: -40px; bottom: 18px; height: 1px;
+        background: linear-gradient(to right, transparent, rgba(156, 195, 234, 0.45), transparent);
+      }
+      .loader__shadow {
+        position: absolute; left: 50%; bottom: 13px; width: 64px; height: 10px; margin-left: -32px;
+        border-radius: 50%; background: rgba(0, 0, 0, 0.45);
+      }
+      .loader__drop { position: absolute; left: 50%; bottom: 18px; width: 72px; margin-left: -36px; }
+      .loader__ball { display: block; width: 72px; height: 72px; transform-origin: 50% 100%; }
+      .loader__spin { transform-box: fill-box; transform-origin: center; }
+      .loader__label {
+        position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .loader__drop { animation: loader-drop 0.52s cubic-bezier(0.55, 0, 0.85, 0.35) infinite alternate; }
+        .loader__ball { animation: loader-squash 0.52s linear infinite alternate; }
+        .loader__shadow { animation: loader-shadow 0.52s cubic-bezier(0.55, 0, 0.85, 0.35) infinite alternate; }
+        .loader__spin { animation: loader-spin 2.2s linear infinite; }
+      }
+      @keyframes loader-drop { from { transform: translateY(-104px); } to { transform: translateY(0); } }
+      @keyframes loader-squash {
+        0%, 82% { transform: scale(1, 1); }
+        100% { transform: scale(1.14, 0.84); }
+      }
+      @keyframes loader-shadow {
+        from { transform: scale(0.45); opacity: 0.35; }
+        to { transform: scale(1); opacity: 1; }
+      }
+      @keyframes loader-spin { to { transform: rotate(360deg); } }
+    </style>
   </head>
   <body>
+    <div id="loader" role="status" aria-live="polite">
+      <span class="loader__label">Loading</span>
+      <div class="loader__stage" aria-hidden="true">
+        <div class="loader__floor"></div>
+        <div class="loader__shadow"></div>
+        <div class="loader__drop">
+          <svg class="loader__ball" viewBox="0 0 100 100">
+            <defs>
+              <radialGradient id="ballShade" cx="38%" cy="32%" r="70%">
+                <stop offset="0%" stop-color="#f59a52" />
+                <stop offset="60%" stop-color="#e2681f" />
+                <stop offset="100%" stop-color="#b44a12" />
+              </radialGradient>
+            </defs>
+            <g class="loader__spin">
+              <circle cx="50" cy="50" r="46" fill="url(#ballShade)" />
+              <g fill="none" stroke="#2b1408" stroke-width="3.2" stroke-linecap="round">
+                <circle cx="50" cy="50" r="46" />
+                <path d="M50 4 V96" />
+                <path d="M4 50 H96" />
+                <path d="M19 15 C35 32 35 68 19 85" />
+                <path d="M81 15 C65 32 65 68 81 85" />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

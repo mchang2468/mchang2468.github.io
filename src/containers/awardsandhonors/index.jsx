@@ -1,28 +1,27 @@
-import React from "react"; 
+import { Page } from '../../components.jsx'
+
+const AWARDS = [
+  'AP Scholar with Distinction',
+  'Class of 1876 Prize in Mathematics',
+  'New Jersey Council for the Social Studies Award',
+  'The Jane H. Herbert French Prize',
+  'Highest Academic Honors',
+  'Community Service Award',
+  '3-Time ACSL Senior Division Finalist',
+  'August H. Daviet Scholarship',
+  'MEGA Hackathon 2022: Business Innovator Award Winner',
+]
 
 const AwardsAndHonors = () => {
-    return (
-        <div>
-            <h1>Awards and Honors</h1>
-            <h2>AP Scholar with Distinction</h2>
-
-            <h2>Class of 1876 Prize in Mathematics</h2>
-            
-            <h2>New Jersey Council of Social Studies Award</h2>
-
-            <h2>The Jane H. Herbert French Prize</h2>
-
-            <h2>Highest Academic Honors</h2>
-
-            <h2>Community Service Award</h2>
-
-            <h2>3-Time ACSL Senior Division Finalist</h2>
-
-            <h2>August H. Daviet Scholarship</h2>
-
-            <h2>MEGA Hackathon 2022: Business Innovator Award Winner</h2>
-        </div>
-    );
+  return (
+    <Page title="Awards & Honors">
+      <ul className="awards">
+        {AWARDS.map((a) => (
+          <li key={a} className="awards__item" data-reveal>{a}</li>
+        ))}
+      </ul>
+    </Page>
+  )
 }
 
-export default AwardsAndHonors;
+export default AwardsAndHonors
