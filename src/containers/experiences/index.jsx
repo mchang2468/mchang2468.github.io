@@ -28,8 +28,8 @@ const EXPERIENCES = [
     role: 'Student Project Manager',
     img: ecosia, fit: 'contain', bg: '#fff',
     points: [
-      'Spearheaded a project with a commercial growth manager at Ecosia to grow the search engine’s user base at universities',
-      'Led a team of Yale undergraduate students in conducting user research and designing product solutions',
+      'Managed team of 10 undergraduates; collaborated with a commercial growth manager at Ecosia to design solutions to grow the user base',
+      'Administered 60+ user interviews with university students, identified prevalent user groups, and devised solutions targeting friction points',
     ],
   },
   {
@@ -53,7 +53,7 @@ const EXPERIENCES = [
   },
   {
     org: 'Lenovo',
-    role: 'Product Design Student Strategist',
+    role: 'Student Product Designer',
     img: lenovo,
     points: [
       'Collaborated with undergraduates and Lenovo employees to design a full solution stack to boost public perception of Lenovo’s TrackPoint',
@@ -76,7 +76,7 @@ const EXPERIENCES = [
     img: ymbb1,
     points: [
       'Analyzed player statistics and created data visualizations for reference by NCAA Division I coaches, contributing to a 24–7 championship season',
-      'Researched statistical records to prepare coaching reports on the efficacy of pick-and-roll defense and ball reversal strategies',
+      'Researched statistical records to prepare coaching reports regarding the efficacy of pick-and-roll defense, ball reversal, and substitution strategies',
     ],
   },
   {
