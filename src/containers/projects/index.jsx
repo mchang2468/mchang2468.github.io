@@ -6,6 +6,14 @@ const GROUPS = [
     title: 'Basketball analytics',
     projects: [
       {
+        name: 'Schedule-Adjusted Season Comparison for Yale MBB',
+        links: [{ label: 'Google Sheets', href: 'https://claude.ai/artifact/2NXwKREyp3v5j25HP4MjiX' }],
+      },
+      {
+        name: 'Basketball Plus-Minus Stats Possession Tracker',
+        links: [{ label: 'Open the tracker', href: 'https://claude.ai/artifact/2NXwKREyp3v5j25HP4MjiX' }],
+      },
+      {
         name: 'Basketball Paint Touches Possession Tracker',
         links: [{ label: 'Open the tracker', href: 'https://claude.ai/public/artifacts/1f22c6a7-5191-4b59-8128-3a65ab681bd9' }],
       },
@@ -39,6 +47,11 @@ const GROUPS = [
         detail: 'Course website',
         links: [{ label: 'Visit the site', href: 'https://mchang2468.github.io/socy1200-new/' }],
       },
+      {
+        name: 'Uneccersarily Difficult Game',
+        detail: 'light game',
+        links: [{ label: 'Play the game', href: 'https://claude.ai/artifact/QNS12Nfx9kfZgf71ToX8ER' }],
+      },
     ],
   },
   {
@@ -63,6 +76,10 @@ const GROUPS = [
         name: 'Tic-Tac-Toe in Python',
         links: [{ label: 'GitHub', href: 'https://github.com/mchang2468/tic-tac-toe' }],
       },
+      {
+        name: 'This Portfolio Website',
+        links: [{ label: 'GitHub', href: 'https://github.com/mchang2468/portfolio' }],
+      }
     ],
   },
 ]
