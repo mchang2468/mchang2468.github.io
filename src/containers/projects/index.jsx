@@ -7,7 +7,7 @@ const GROUPS = [
     projects: [
       {
         name: 'Schedule-Adjusted Season Comparison for Yale MBB',
-        links: [{ label: 'Google Sheets', href: 'https://claude.ai/artifact/2NXwKREyp3v5j25HP4MjiX' }],
+        links: [{ label: 'Open the tracker', href: 'https://claude.ai/artifact/2NXwKREyp3v5j25HP4MjiX' }],
       },
       {
         name: 'Basketball Plus-Minus Stats Possession Tracker',
