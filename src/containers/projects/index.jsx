@@ -78,7 +78,7 @@ const GROUPS = [
       },
       {
         name: 'This Portfolio Website',
-        links: [{ label: 'GitHub', href: 'https://github.com/mchang2468/portfolio' }],
+        links: [{ label: 'GitHub', href: 'https://github.com/mchang2468/mchang2468.github.io' }],
       }
     ],
   },
